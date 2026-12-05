@@ -417,7 +417,6 @@ EVclock[idEV] = 0</label>
 		</location>
 		<location id="id78" x="51" y="-25">
 			<name x="41" y="-59">SendSDPResponse</name>
-			<label kind="invariant" x="41" y="-8">CSsdpT &lt;= 3</label>
 		</location>
 		<init ref="id76"/>
 		<transition id="id79">
@@ -629,7 +628,6 @@ EVclock[idEV] = 0</label>
 		</location>
 		<location id="id122" x="94" y="-59">
 			<name x="84" y="-93">SendFakeResponse</name>
-			<label kind="invariant" x="84" y="-42">evesdpT &lt;= 3</label>
 		</location>
 		<init ref="id120"/>
 		<transition id="id123">
@@ -693,7 +691,7 @@ system EV,CS,EVE,EVE2,PT, RSU, CSsdp, EVEsdp;
 		<query>
 			<formula>A[] not deadlock</formula>
 			<comment/>
-			<result outcome="success" type="quality" timestamp="2026-10-29 00:57:43 -0600">
+			<result outcome="success" type="quality" timestamp="2026-12-04 18:56:58 -0700">
 			</result>
 		</query>
 		<query>
